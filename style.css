@@ -1,0 +1,80 @@
+body {
+  font-family: Tahoma, Verdana, Arial, Helvetica, sans-serif;
+  background-color: #FEF0E7}
+
+h1 {
+  text-align: center;
+color: #F06B0C;
+}
+
+h2 {
+  text-align: left;
+}
+
+a {
+  color: #00AAAA;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  margin: 25px
+}
+
+.goldfish {
+  display: block;
+  position: relative;
+  margin: 0 auto; 
+  width: 30%;   
+  height: auto;
+}
+
+.venns {
+  display: block;
+  position: relative;
+  margin: 5 auto; 
+  width: 40%;   
+  height: auto;
+}
+
+.bird {
+  display: block;
+  margin: 0 auto; 
+  height: auto;
+  top: 0; 
+  width: 100%;
+  max-width: 500px;   
+}
+
+.bird-wrapper {
+  display: flex;
+  justify-content: center;  
+  align-items: flex-start;  
+  margin-top: 0;
+}
+
+
+.middle {
+  transition: .5s ease;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%)
+}
+
+.container:hover .bird {
+  opacity: 0.3;
+}
+
+.container:hover .middle {
+  opacity: 1;
+}
+
+.text {
+  background-color: #4CAF50;
+  color: white;
+  font-size: 16px;
+  padding: 16px 32px;
+}
