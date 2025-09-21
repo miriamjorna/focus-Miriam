@@ -1,2 +1,2 @@
 # focus-Miriam
-A skeleton website on focus
+A skeleton website on the subject of focus
